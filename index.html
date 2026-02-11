@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>個人自我介紹網站</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <header class="header">
+  <div class="header_titles">
+    <h1 class="title1" data-i18n="header.name">盧韻安</h1>
+    <h3 class="title2" data-i18n="header.name_en">Yun An Lu</h3>
+  </div>
+  <nav class="nav"><a href="#hero" data-i18n="nav.home">Home</a><a href="#about" data-i18n="nav.about">About Me</a><a href="#experience" data-i18n="nav.experience">Experience</a><a href="#skills" data-i18n="nav.skills">Skills</a><a href="#lab" data-i18n="nav.lab">Lab & Thesis</a><a href="#works" data-i18n="nav.works">Works</a><a href="#contact" data-i18n="nav.contact">Contact</a></nav>
+  <button class="btn btn--sm btn--ghost langToggle" id="langToggle" type="button" aria-label="Switch language">EN</button>
+</header>
+<main>
+  <!-- Hero-->
+  <section class="hero reveal" id="hero" data-section="hero">
+    <div class="layout">
+      <div class="graph"><span class="photo_label" data-i18n="hero.photo_label">盧韻安 | Project Engineer</span><img class="photo" src="https://raw.githubusercontent.com/annnn-lu/portfolio/main/images/photo.jpg" alt="盧韻安個人照片" data-i18n-attr="alt:hero.photo_alt"/></div>
+      <div class="content">
+        <h2><span data-i18n="hero.title">專案工程師</span><span class="highlight" data-i18n="hero.subtitle">企業數位轉型 × 系統導入</span></h2>
+        <div class="tags"><span class="tag" data-i18n="hero.tag_erp">ERP</span><span class="tag" data-i18n="hero.tag_flow">流程設計</span><span class="tag" data-i18n="hero.tag_comm">跨部門溝通</span><span class="tag" data-i18n="hero.tag_impl">系統落地</span></div>
+        <div class="hero_cards">
+          <div class="hero_card"><strong data-i18n="hero.card1_title">專案工程師</strong><span data-i18n="hero.card1_desc">將企業需求轉化為可落地的數位系統與流程</span></div>
+          <div class="hero_card"><strong data-i18n="hero.card2_title">跨域整合背景</strong><span data-i18n="hero.card2_desc">商管 × 理工 × ESG，理解不同角色的關注點</span></div>
+        </div>
+        <div class="hero_moreWrap">
+          <button class="hero_moreBtn" type="button" aria-expanded="false"><span class="moreText" data-i18n="common.more_highlights">More</span><span class="arrow">▾</span></button>
+          <div class="hero_more">
+            <div class="hero_cards">
+              <div class="hero_card"><strong data-i18n="hero.more1_title">核心能力</strong><span data-i18n="hero.more1_desc">需求釐清、流程設計、文件與系統落地</span></div>
+              <div class="hero_card"><strong data-i18n="hero.more2_title">關鍵角色</strong><span data-i18n="hero.more2_desc">跨部門與技術團隊之間的溝通橋樑</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="btns"><a class="btn btn--primary contact" href="#contact" data-i18n="hero.btn_contact">Contact Me</a><a class="btn btn--secondary works" href="#works" data-i18n="hero.btn_works">View Works</a><a class="btn btn--ghost btn--sm slides" href="https://www.canva.com/design/DAGEhSPnPPA/rc89DnQotpHHHAwSF8FD_A/edit" target="_blank" rel="noopener" data-i18n="hero.btn_slides">View Slides →</a></div>
+      </div>
+    </div>
+  </section>
+  <!-- About-->
+  <section class="block reveal" id="about" data-section="about">
+    <h2 data-i18n="about.heading">關於我｜About Me</h2>
+    <div class="about">
+      <div class="me"><span class="about_kicker" data-i18n="about.kicker">PROFILE</span>
+        <div class="me_header">
+          <div class="me_name">
+            <div class="name_zh" data-i18n="about.name_primary">盧韻安</div>
+            <div class="name_en" data-i18n="about.name_secondary">Debbie Lu</div>
+          </div>
+          <div class="me_meta" data-i18n="about.role">Project Engineer</div>
+        </div>
+        <div class="me_quote" data-i18n="about.quote">在模糊需求中，將想法轉為可執行的系統與流程。</div>
+        <div class="me_grid">
+          <div class="me_item">
+            <h5 data-i18n="about.hobby_title">興趣</h5>
+            <ul class="me_list">
+              <li data-i18n="about.hobby_1">旅遊</li>
+              <li data-i18n="about.hobby_2">露營</li>
+              <li data-i18n="about.hobby_3">馬拉松</li>
+            </ul>
+          </div>
+          <div class="me_item">
+            <h5 data-i18n="about.mbti_title">MBTI:ISFJ-A</h5>
+            <div class="mbti_head"></div>
+            <ul class="mbti_traits">
+              <li data-i18n="about.mbti_trait_1">明確指令</li>
+              <li data-i18n="about.mbti_trait_2">面對面溝通</li>
+              <li data-i18n="about.mbti_trait_3">重視邏輯與細節</li>
+            </ul>
+          </div>
+        </div>
+        <div class="me_note"><span class="note_tag" data-i18n="about.note_tag">NOTE</span>
+          <p class="note_text" data-i18n="about.note_text">See more in Pick me.</p><a class="pick_link" href="https://www.canva.com/design/DAGRlY59pPc/Qp2L1ADSTGPVBStLwGoB8A/edit" target="_blank" data-i18n="about.pick_link">Pick me →</a>
+        </div>
+      </div>
+      <div class="degree">
+        <h4 data-i18n="about.edu_heading">🎓 學歷 Education</h4>
+        <div class="edu_list">
+          <div class="edu_item">
+            <div class="edu_time">2022/09 – 2024/06</div>
+            <div class="edu_body">
+              <h5><span class="edu_title" data-i18n="about.edu_1_title">中正大學｜碩士</span><span class="edu_major" data-i18n="about.edu_1_major">| 企業管理研究所</span></h5>
+            </div>
+          </div>
+          <div class="edu_item">
+            <div class="edu_time">2018/06 – 2022/06</div>
+            <div class="edu_body">
+              <h5><span class="edu_title" data-i18n="about.edu_2_title">中原大學｜學士</span><span class="edu_major" data-i18n="about.edu_2_major">| 主修：物理系光電材料組</span></h5>
+            </div>
+          </div>
+          <div class="edu_item">
+            <div class="edu_time">2018/06 – 2022/06</div>
+            <div class="edu_body">
+              <h5><span class="edu_title" data-i18n="about.edu_3_title">中原大學｜學士</span><span class="edu_major" data-i18n="about.edu_3_major">| 輔修：工業系工業工程組</span></h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Experience-->
+  <section class="experience block reveal" id="experience" data-section="experience">
+    <h2 data-i18n="experience.heading">工作經歷｜Experience</h2>
+    <div class="experience_list">
+      <div class="experience_item">
+        <div class="exp_header"><span class="exp_kicker" data-i18n="experience.work04.kicker">WORK 04</span>
+          <h4 data-i18n="experience.work04.title">三洋維士比集團｜專案工程師</h4>
+          <p class="time" data-i18n="experience.work04.time">2026 / 01 ～ now</p>
+          <p class="highlight" data-i18n="experience.work04.highlight">企業數位轉型與內部系統導入，橫跨需求、文件與教育訓練。</p>
+          <ul>
+            <li data-i18n="experience.work04.ul_1">協助集團數位轉型。</li>
+            <li data-i18n="experience.work04.ul_2">撰寫技術文件。</li>
+            <li data-i18n="experience.work04.ul_3">教育訓練與技術支援。</li>
+          </ul>
+          <button class="exp_toggle" type="button" aria-expanded="false"><span data-i18n="common.more">more</span><span class="arrow">▾</span></button>
+        </div>
+        <div class="exp_detail">
+          <ul>
+            <li data-i18n="experience.work04.d_1">協助集團數位轉型（ERP 系統、電子簽核）。</li>
+            <li data-i18n="experience.work04.d_2">撰寫系統需求規格、設計文件、實施計畫。</li>
+            <li data-i18n="experience.work04.d_3">協助教育訓練，提供技術支援與問題排除。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="experience_item">
+        <div class="exp_header"><span class="exp_kicker" data-i18n="experience.work03.kicker">WORK 03</span>
+          <h4 data-i18n="experience.work03.title">肚肚股份有限公司｜品牌專案經理</h4>
+          <p class="time" data-i18n="experience.work03.time">2024 / 09 ～ 2025 / 12</p>
+          <p class="highlight" data-i18n="experience.work03.highlight">大型連鎖品牌、科技廠 POS 系統導入；管理多專案並成功落地需求。</p>
+          <ul>
+            <li><strong>1,300+</strong><span data-i18n="experience.work03.ul_1_tail"> 間大型餐飲品牌門市系統導入。</span></li>
+            <li><strong>5~7</strong><span data-i18n="experience.work03.ul_2_tail"> 件專案並行管理。</span></li>
+            <li data-i18n="experience.work03.ul_3">建立 SOP 與需求評估。</li>
+          </ul>
+          <button class="exp_toggle" type="button" aria-expanded="false"><span data-i18n="common.more">more</span><span class="arrow">▾</span></button>
+        </div>
+        <div class="exp_detail">
+          <ul>
+            <li data-i18n="experience.work03.d_1">主導超過 1,300+ 餐飲門市（美芝城、Qburger、王品、客美多、雪坊）專案上線。</li>
+            <li data-i18n="experience.work03.d_1b">推動科技廠員工餐廳 POS 上線（輝達、聯發科），負責會議協調與需求評估。</li>
+            <li><span data-i18n="experience.work03.d_2_prefix">同時管理</span><span class="badge">5–7</span><span data-i18n="experience.work03.d_2_suffix"> 件專案，使用 WBS、甘特圖控管進度。</span>
+              <li data-i18n="experience.work03.d_3">跨部門協作並推動多項客製化功能落地。</li>
+              <li data-i18n="experience.work03.d_4">建立 SOP、需求評估與功能排序機制。</li>
+              <li data-i18n="experience.work03.d_5">參與海外導入與市場拓展評估。</li>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="experience_item">
+        <div class="exp_header"><span class="exp_kicker" data-i18n="experience.intern02.kicker">INTERN 02</span>
+          <h4 data-i18n="experience.intern02.title">亞福儲能股份有限公司｜數據分析實習生</h4>
+          <p class="time" data-i18n="experience.intern02.time">2022 / 03 ～ 2024 / 06</p>
+          <p class="highlight" data-i18n="experience.intern02.highlight">負責產業與技術資料分析，支援研發與策略簡報決策</p>
+          <ul>
+            <li data-i18n="experience.intern02.ul_1">電池技術分析與彙整。</li>
+            <li data-i18n="experience.intern02.ul_2">專利與節能資料分析。</li>
+            <li data-i18n="experience.intern02.ul_3">團隊簡報製作。</li>
+          </ul>
+          <button class="exp_toggle" type="button" aria-expanded="false"><span data-i18n="common.more">more</span><span class="arrow">▾</span></button>
+        </div>
+        <div class="exp_detail">
+          <ul>
+            <li data-i18n="experience.intern02.d_1">分析電池技術與安規文獻 30 篇。</li>
+            <li data-i18n="experience.intern02.d_2">專利資料（快充、無線充電、節能應用）20 篇。</li>
+            <li data-i18n="experience.intern02.d_3">產業與價值鏈報告 10 篇。</li>
+            <li data-i18n="experience.intern02.d_4">支援 Mentor 進行簡報與研發策略分析。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="experience_item">
+        <div class="exp_header"><span class="exp_kicker" data-i18n="experience.intern01.kicker">INTERN 01</span>
+          <h4 data-i18n="experience.intern01.title">浚展科技股份有限公司｜實習生</h4>
+          <p class="time" data-i18n="experience.intern01.time">2020 / 07 ～ 2020 / 09</p>
+          <p class="highlight" data-i18n="experience.intern01.highlight">參與市場開發與技術專案，建立對產業與客戶需求的理解</p>
+          <ul>
+            <li data-i18n="experience.intern01.ul_1">國內外客戶開發。</li>
+            <li data-i18n="experience.intern01.ul_2">客戶需求評估。</li>
+          </ul>
+          <button class="exp_toggle" type="button" aria-expanded="false"><span data-i18n="common.more">more</span><span class="arrow">▾</span></button>
+        </div>
+        <div class="exp_detail">
+          <ul>
+            <li data-i18n="experience.intern01.d_1">潛在客戶開發與產品介紹、需求確認。</li>
+            <li data-i18n="experience.intern01.d_2">參與光學影像相關技術專案。</li>
+            <li data-i18n="experience.intern01.d_3">參與展會專案（螺絲螺帽展）。</li>
+            <li data-i18n="experience.intern01.d_4">供應商評估分析。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Skills-->
+  <section class="skills block reveal" id="skills" data-section="skills">
+    <h2 data-i18n="skills.heading">技能｜Skills</h2>
+    <div class="skills_grid">
+      <div class="skill_group">
+        <h3 data-i18n="skills.g1_title">基礎前端設計｜Frontend / UI</h3>
+        <div class="skill_tags"><span class="tag" data-i18n="skills.g1_t1">HTML / Pug</span><span class="tag" data-i18n="skills.g1_t2">CSS / Sass</span><span class="tag" data-i18n="skills.g1_t3">JavaScript / jQuery</span></div>
+      </div>
+      <div class="skill_group">
+        <h3 data-i18n="skills.g2_title">資料分析｜Data Analysis</h3>
+        <div class="skill_tags"><span class="tag" data-i18n="skills.g2_t1">Excel（樞紐分析）</span><span class="tag" data-i18n="skills.g2_t2">PowerPoint</span><span class="tag" data-i18n="skills.g2_t3">DEA (資料包絡分析)</span><span class="tag" data-i18n="skills.g2_t4">AutoCAD</span></div>
+      </div>
+      <div class="skill_group">
+        <h3 data-i18n="skills.g3_title">專案管理｜Project Management</h3>
+        <div class="skill_tags"><span class="tag" data-i18n="skills.g3_t1">WBS / 甘特圖</span><span class="tag" data-i18n="skills.g3_t2">需求分析</span><span class="tag" data-i18n="skills.g3_t3">技術文件撰寫</span></div>
+      </div>
+      <div class="skill_group">
+        <h3 data-i18n="skills.g4_title">語言｜language</h3>
+        <div class="skill_tags"><span class="tag" data-i18n="skills.g4_t1">English（TOEIC 750｜ Listening & Reading）</span></div>
+      </div>
+    </div>
+  </section>
+  <!-- Lab & Thesis-->
+  <section class="lab block reveal" id="lab" data-section="lab">
+    <h2 data-i18n="lab.heading">研究 ＆論文｜Lab & Thesis</h2>
+    <div class="lab_wrap">
+      <details class="lab_panel">
+        <summary class="lab_sum"><span class="lab_kicker" data-i18n="lab.lab1.kicker">研究室</span><span class="lab_title" data-i18n="lab.lab1.title">磁性奈米研究室</span><span class="lab_deck" data-i18n="lab.lab1.deck">使用 XRD 與拉曼分析磁性材料特性</span></summary>
+        <div class="lab_body">
+          <div class="lab_specs">
+            <div class="spec"><span class="k" data-i18n="lab.lab1.spec1_k">研究主題</span><span class="v" data-i18n="lab.lab1.spec1_v">Fe 相關磁性材料特性</span></div>
+            <div class="spec"><span class="k" data-i18n="lab.lab1.spec2_k">使用工具</span><span class="v" data-i18n="lab.lab1.spec2_v">XRD｜拉曼（Raman）</span></div>
+            <div class="spec"><span class="k" data-i18n="lab.lab1.spec3_k">我的貢獻</span><span class="v" data-i18n="lab.lab1.spec3_v">實驗流程建立與資料分析解讀</span></div>
+          </div>
+          <div class="lab_more">
+            <p class="lab_para" data-i18n="lab.lab1.p1">
+              - 奈米結構之磁性研究以磁性物質之磁特性為主體，透過不同方式合成奈米磁性粒子，
+              並進一步分析其物理特性與材料行為。
+            </p>
+            <p class="lab_para" data-i18n="lab.lab1.p2">- 建立實驗設計、量測到結果解讀的完整流程，提升研究效率與可重現性。</p>
+          </div>
+        </div>
+      </details>
+      <details class="lab_panel">
+        <summary class="lab_sum"><span class="lab_kicker" data-i18n="lab.thesis.kicker">論文</span><span class="lab_title" data-i18n="lab.thesis.title">航空業 ESG 效率評估（19 間航空公司）</span><span class="lab_deck" data-i18n="lab.thesis.deck">以 DEA 評估 ESG 相關指標並比較效率差異</span></summary>
+        <div class="lab_body">
+          <div class="lab_specs">
+            <div class="spec"><span class="k" data-i18n="lab.thesis.spec1_k">研究方法</span><span class="v" data-i18n="lab.thesis.spec1_v">DEA（資料包絡分析）</span></div>
+            <div class="spec"><span class="k" data-i18n="lab.thesis.spec2_k">研究重點</span><span class="v" data-i18n="lab.thesis.spec2_v">ESG 指標納入效率模型與比較</span></div>
+            <div class="spec"><span class="k" data-i18n="lab.thesis.spec3_k">管理意涵</span><span class="v" data-i18n="lab.thesis.spec3_v">提供策略參考與效率提升方向</span></div>
+          </div>
+          <div class="lab_more">
+            <p class="thesis_topic" data-i18n="lab.thesis.topic">論文題目：以資料包絡分析評估航空公司 ESG 績效－以 19 間國際航空公司為例</p>
+            <ul class="lab_list">
+              <li data-i18n="lab.thesis.li_1">研究方法：DEA（資料包絡分析）＋保證區域＋分群分析</li>
+              <li data-i18n="lab.thesis.li_2">研究重點：ESG 指標納入效率模型、跨航空公司效率差異比較、ESG 表現與營運效率之關聯</li>
+              <li data-i18n="lab.thesis.li_3">結論/價值：提供管理者、政策制定者與利害關係人理解現況並制定未來策略的參考</li>
+              <li data-i18n="lab.thesis.li_4">關鍵字：DEA、保證區域、分群分析、ESG、效率、航空業</li>
+            </ul>
+          </div>
+        </div>
+      </details>
+      <details class="lab_panel">
+        <summary class="lab_sum"><span class="lab_kicker" data-i18n="lab.proposal.kicker">商業提案</span><span class="lab_title" data-i18n="lab.proposal.title">資料應用與競賽提案（精選）</span><span class="lab_deck" data-i18n="lab.proposal.deck">企劃書撰寫 × 團隊協作 × 資料蒐集與分析</span></summary>
+        <div class="lab_body">
+          <div class="lab_specs">
+            <div class="spec"><span class="k" data-i18n="lab.proposal.spec1_k">精選提案</span><span class="v" data-i18n="lab.proposal.spec1_v">保誠人壽商業競賽</span></div>
+            <div class="spec"><span class="k" data-i18n="lab.proposal.spec2_k">精選提案</span><span class="v" data-i18n="lab.proposal.spec2_v">內政部統計處資料應用競賽</span></div>
+            <div class="spec"><span class="k" data-i18n="lab.proposal.spec3_k">核心能力</span><span class="v" data-i18n="lab.proposal.spec3_v">溝通協作｜企劃撰寫｜資料分析｜創新提案</span></div>
+          </div>
+          <div class="lab_more">
+            <ul class="lab_list">
+              <li data-i18n="lab.proposal.li_1">工作坊（營運模式）＋提案發想＋企劃書撰寫</li>
+              <li data-i18n="lab.proposal.li_2">資料蒐集與應用、企劃書撰寫、數據分析與視覺化</li>
+              <li data-i18n="lab.proposal.li_3">國科會計畫助理：程序理解、報帳流程、資料收集與整理</li>
+            </ul>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+  <!-- Works-->
+  <section class="works block reveal" id="works" data-section="works">
+    <h2 data-i18n="works.heading">作品｜Works</h2>
+    <div class="work_list"><a class="work card" href="https://annnn-lu.github.io/weather-box-20260204/" target="_blank" rel="noopener" style="--thumb:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fannnn-lu.github.io%2Fweather-box-20260204%2F?w=1200')"><span class="work_thumb" aria-hidden="true"></span>
+        <div class="work_body"><span class="work_kicker">WEB / MOTION</span>
+          <h3 class="work_title" data-i18n="works.w1.title">動態天氣盒子｜Weather Box</h3>
+          <p class="work_desc" data-i18n="works.w1.desc">SVG＋CSS Animation 製作晴／雨／多雲狀態切換與動態情境。</p>
+          <p class="work_do"><span class="label" data-i18n="works.do_label">I do...</span><span class="text" data-i18n="works.w1.do_text">SVG 繪製、動畫節奏、狀態視覺規則</span></p><span class="more" data-i18n="common.project_link">作品連結 →</span>
+        </div></a><a class="work card" href="https://annnn-lu.github.io/Mobile-UI-Interaction-Simulator/" target="_blank" rel="noopener" style="--thumb:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fannnn-lu.github.io%2FMobile-UI-Interaction-Simulator%2F?w=1200')"><span class="work_thumb" aria-hidden="true"></span>
+        <div class="work_body"><span class="work_kicker">UI / PROTOTYPE</span>
+          <h3 class="work_title" data-i18n="works.w2.title">手機介面互動｜Interaction Simulator</h3>
+          <p class="work_desc" data-i18n="works.w2.desc">UI 切頁＋jQuery，模擬常見 App 互動流程與轉場節奏。</p>
+          <p class="work_do"><span class="label" data-i18n="works.do_label">I do...</span><span class="text" data-i18n="works.w2.do_text">版面結構、切頁邏輯、互動流程與轉場</span></p><span class="more" data-i18n="common.project_link">作品連結 →</span>
+        </div></a><a class="work card" href="https://youtu.be/ajs5EtWfOPA" target="_blank" rel="noopener" style="--thumb:url('https://img.youtube.com/vi/ajs5EtWfOPA/hqdefault.jpg')"><span class="work_thumb" aria-hidden="true"></span>
+        <div class="work_body"><span class="work_kicker">VIDEO / STORY</span>
+          <h3 class="work_title" data-i18n="works.w3.title">政府｜地下水影片製作</h3>
+          <p class="work_desc" data-i18n="works.w3.desc">將議題內容轉成視覺敘事，強化可理解性與觀看節奏。</p>
+          <p class="work_do"><span class="label" data-i18n="works.do_label">I do...</span><span class="text" data-i18n="works.w3.do_text">內容發想、分鏡方向、後製效果（字卡／轉場／節奏）</span></p><span class="more" data-i18n="common.project_link">作品連結 →</span>
+        </div></a></div>
+  </section>
+  <footer class="footer reveal" id="contact" data-section="contact">
+    <div class="footer_inner">
+      <h3 class="footer_name" data-i18n="contact.name">盧韻安｜Yun An Lu</h3>
+      <p class="footer_role" data-i18n="contact.role">專案工程師｜數位轉型・系統導入</p>
+      <div class="footer_info">
+        <p>📍<span style="margin-left:10px" data-i18n="contact.location">Kaohsiung, Taiwan</span></p>
+        <p>| ✉️ <a class="footer_link" href="mailto:a0929045038@gmail.com">a0929045038@gmail.com</a></p>
+        <p>| ☎︎ <a class="footer_link" href="tel:+886929045038">+886 929-045-038</a></p>
+      </div>
+      <div class="footer_links"><a href="#hero" data-i18n="common.back_to_top">Back to Top ↑</a></div>
+    </div>
+  </footer>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+    <script src='https://code.jquery.com/jquery-3.7.1.min.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>
