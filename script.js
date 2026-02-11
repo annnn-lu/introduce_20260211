@@ -174,7 +174,7 @@ const I18N = {
         spec2_v: "ESG 指標納入效率模型與比較",
         spec3_k: "管理意涵",
         spec3_v: "提供策略參考與效率提升方向",
-        topic: "論文題目：以資料包絡分析評估航空公司 ESG 績效－以 19 間國際航空公司為例",
+        topic: "論文題目：應用資料包絡分析法與集群分析評估國際航空公司之 ESG 經營效率",
         li_1: "研究方法：DEA（資料包絡分析）＋保證區域＋分群分析",
         li_2: "研究重點：ESG 指標納入效率模型、跨航空公司效率差異比較、ESG 表現與營運效率之關聯",
         li_3: "結論/價值：提供管理者、政策制定者與利害關係人理解現況並制定未來策略的參考",
@@ -388,7 +388,7 @@ const I18N = {
       },
       thesis: {
         kicker: "THESIS",
-        title: "Airline ESG Efficiency Evaluation (19 airlines)",
+        title: "Applying Data Envelopment Analysis and Cluster Analysis to Evaluate the ESG Operational Efficiency of International Airlines",
         deck: "Used DEA to evaluate ESG-related indicators and compare efficiency",
         spec1_k: "Method",
         spec1_v: "DEA (Data Envelopment Analysis)",
